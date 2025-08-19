@@ -24,3 +24,32 @@ hs_err_pid*
 replay_pid*
 
 node_modules/
+
+# === MacOS junk ===
+.DS_Store
+
+# === Expo / React Native extra ===
+.expo/
+.expo-shared/
+android/app/build/
+ios/build/
+ios/Pods/
+expo-debug.log
+
+# === IDE junk ===
+*.iml
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+bin/
+
+# === Environment / Secrets ===
+*.env
+application.properties
+application.yml
+
+# === Spring Boot build ===
+target/
+
